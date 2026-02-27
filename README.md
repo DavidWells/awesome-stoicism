@@ -993,6 +993,7 @@ Resources around stoic philosophy.
 - [Daily Stoic](https://dailystoic.com/)
 - [Stoicism](https://plato.stanford.edu/entries/stoicism/) - (Stanford Encyclopedia of Philosophy)
 - [Modern Stoicism – Home of Stoicon & Stoic Week](https://modernstoicism.com/)
+- [KeepRule](https://keeprule.com/) - 1,300+ decision-making principles from 26 masters including Buffett, Munger, and other investors who apply stoic discipline to investing decisions. Features 95+ scenario walkthroughs for practicing rational thinking under pressure.
 
 ## Podcasts
 
