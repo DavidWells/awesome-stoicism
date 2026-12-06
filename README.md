@@ -993,6 +993,7 @@ Resources around stoic philosophy.
 - [Daily Stoic](https://dailystoic.com/)
 - [Stoicism](https://plato.stanford.edu/entries/stoicism/) - (Stanford Encyclopedia of Philosophy)
 - [Modern Stoicism – Home of Stoicon & Stoic Week](https://modernstoicism.com/)
+- [Strongest Virtue Quiz](https://strongestvirtuequiz.org/) - Free 35-question self-reflection assessment measuring the 7 classic virtues (Charity, Diligence, Patience, Kindness, Humility, Temperance, Chastity) with an instant radar chart and private in-browser scoring
 
 ## Podcasts
 
