@@ -993,6 +993,7 @@ Resources around stoic philosophy.
 - [Daily Stoic](https://dailystoic.com/)
 - [Stoicism](https://plato.stanford.edu/entries/stoicism/) - (Stanford Encyclopedia of Philosophy)
 - [Modern Stoicism – Home of Stoicon & Stoic Week](https://modernstoicism.com/)
+- [Ancient Philosophy Path](https://ancientphilosophypath.com/schools/stoic/) - a free six-axis philosophy test; Stoicism is one of the sixteen schools it covers, with a sourced page on the Stoa and its arguments.
 
 ## Podcasts
 
